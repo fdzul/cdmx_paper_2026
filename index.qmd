@@ -1,0 +1,101 @@
+---
+title: "Risk of dengue Transmission in the metropolitan area of Mexico City"
+subtitle: "Felipe Dzul-Manzanilla"
+format:
+  revealjs:
+    theme: default
+    slide-number: true
+    transition: slide
+    background-transition: fade
+    css: styles_morena.css
+    logo: "https://www.insp.mx/assets/images/insp.png"
+    footer: "Desarrollo de Paquetes en R"
+    chalkboard: false
+    highlight-style: github
+    code-line-numbers: true
+    width: 1280
+    height: 720
+execute:
+  echo: true
+  eval: false
+---
+
+## Comentarios del revisor 1
+
+
+::: {.callout-note icon=false appearance="minimal"}
+
+1. Datos de *Ae. aegypti* de diferentes fuentes, años y métodos de colecta
+2. Exclusión del 40% de casos importados para validez interna
+3. Validación con 2025.
+4. Pseudoausencias sin filtro ambiental (temperatura y altitud) (enviromentally-constrained background)
+5. Uso de worclim (WorldClim version 2.1 climate data for 1970-2000).
+6. Reproducibilidad, no hay paquete de R y enlaces operativos verificables.
+
+
+:::
+
+---
+
+## Recomendaciones del revisor 1
+
+
+:::: {.columns}
+
+::: {.column width="48%"}
+
+::: {.install-box}
+
+::: {.install-header .install-r}
+**Recomendación 1**
+:::
+
+::: {.install-body}
+- Repetir el análisis con sólo presencias (MaxEnt o modelos de ocupabilidad)
+ ó producir pseudo-ausencias condicionadas a la temperatura o altitud.
+
+:::
+
+:::
+
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+
+::: {.install-box}
+
+::: {.install-header .install-rstudio}
+**Recomendación 2**
+:::
+
+::: {.install-body}
+
+- Validación del modelo con datos de ovitrampas del año 2025 (posteriores a entrenamiento)
+
+:::
+
+:::
+
+:::
+
+::::
+---
+
+## Work Flow 1
+
+## LightGBM versus XGBoost.
+
+![](both_models.png)
+
+## Internal and External Validation with XGBoost 
+
+![](xgboost_table.png)
+
+
+
+
+
+
